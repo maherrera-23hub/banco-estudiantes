@@ -5,10 +5,10 @@ const saldoInicial = 1000;
 // Función para procesar retiro
 function procesarRetiro(nombre, correo, monto) {
 if (monto <= saldoInicial) {
-return { ok: true, mensaje: ` Hola bienvenido a mariana herrera ${nombre}, retiro aprobado`, saldo: saldoInicial -
+return { ok: true, mensaje: ` Hola bienvenido al sistema bancario de mariana herrera ${nombre}, retiro aprobado`, saldo: saldoInicial -
 monto };
 } else {
-    return { ok: false, mensaje: ` Hola bienvenido a mariana herrera ${nombre}, no tienes suficiente saldo`, saldo:
+    return { ok: false, mensaje: ` Hola bienvenido al sistema bancario de mariana herrera ${nombre}, no tienes suficiente saldo`, saldo:
 saldoInicial };
 }
 }
